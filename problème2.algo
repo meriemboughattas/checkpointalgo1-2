@@ -1,0 +1,66 @@
+ROCEDURE dot_product(v1 : ARRAY OF REAL, v2 : ARRAY OF REAL, m : INTEGER, ps : REAL)
+VAR
+    k : INTEGER
+BEGIN
+    ps := 0.0
+    FOR k FROM 0 TO m - 1 DO
+        ps := ps + v1[k] * v2[k]
+    END_FOR
+END_PROCEDURE
+
+ALGO 2 :
+
+ ALLGORITHM Check
+
+VAR 
+
+  i,j,m,n: integer
+  ps:REAL
+  BEGIN
+
+ WRITE("Enter number of pairs (n): ")
+    READ(n)
+ WRITE("Enter vector dimension (m): ")
+    READ(m)
+
+For i FROM 0 to n-1 DO
+  FOR j FROM 0 to m-1 DO 
+     READ(v1[i][j])
+
+For i FROM 0 to n-1 DO
+  FOR j FROM 0 to m-1 DO 
+     READ(v2[i][j])
+  END_FOR
+END_FOR
+ps=0
+dot_product(v1,v2,m,ps)
+
+
+//  If function
+
+ps=Dot_product(v1,v2,m)
+
+
+IF(ps=0)
+  WRITE("vectors is not orthogonal")
+ELSE
+  WRITE("vectors is orthogonal")
+END_IF
+
+END
+
+
+
+FUNCTION dot_product(i,j,m,n:integer).:INTEGER
+
+
+VAR
+    sum, k : INTEGER
+
+BEGIN
+    ps := 0.0
+    FOR k FROM 0 TO m - 1 DO
+        ps := ps + v1[k] * v2[k]
+    END_FOR
+  return sum
+  END
